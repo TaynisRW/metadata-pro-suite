@@ -1,0 +1,6 @@
+streamlit
+Pillow
+piexif
+pandas
+requests
+fpdf
